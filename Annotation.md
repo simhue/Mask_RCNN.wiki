@@ -1,4 +1,4 @@
-Other than the original MaskRCNN the ROIs are not determined by the pixel coordinates but by geographical coordinates. To annotate ROIs with a specific disease, a GeoJson has to be defined with the respective coordinates. Each annotation has to be in a separate file. They are going to be collected in a FeatureCollection while querying for Sentinel products. The files are saved in `datasets/crop-disease`.  
+Other than the original MaskRCNN the ROIs are not determined by the pixel coordinates but by geographical coordinates. To annotate ROIs with a specific disease, a GeoJson has to be defined with the respective coordinates. Each annotation has to be in a separate file. They are going to be collected in a FeatureCollection while querying for Sentinel products. The files are saved in `datasets`.  
 
 The ROI Polygon is wrapped in a Feature with additional properties:
 
